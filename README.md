@@ -68,6 +68,7 @@ The [archived overall accuracy table](reference_results/Overall_accuracy_bootstr
 ├── .gitignore
 ├── question distribution.png
 ├── requirements.txt
+├── CONTRIBUTING.md        Contribution guidelines
 ├── LICENSE
 └── README.md
 ```
@@ -106,6 +107,10 @@ The [code guide](code/README.md) describes the generation settings and the colle
 ## Archived release
 
 Hydro-SE Bench is archived on Zenodo: 10.5281/zenodo.24139353.
+
+## Contributing
+
+We welcome new questions, corrections to existing questions, and evaluation results for additional models. See [CONTRIBUTING.md](CONTRIBUTING.md) for submission guidelines, review requirements, and contributor credit.
 
 ## 📝 License
 
